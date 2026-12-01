@@ -4,6 +4,26 @@ Section: metapackages
 Installed-Size: 1
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: all
+Version: 0.5.1
+Depends: handtop-core (= 0.5.1), handtop-desktop (= 0.5.1), handtop-video (= 0.5.1), handtop-keyring, handtop-platform-h700 (= 0.5.1)
+Filename: pool/main/h/handtop/handtop_0.5.1_all.deb
+Size: 1060
+MD5sum: 4d3d6e42f3913cb8fb3bbe3abfc38888
+SHA1: d475b79b842af7866c056b8ac7dd0525221465b7
+SHA256: abdeeb91ad7f5fd94852867a14c53968b8776dd46cbc67d253f32aecd974fa2d
+SHA512: 6f98ea28de9c63da74080650e8c50f44e70420b4b673d13e11531f662d25df96c36a92844a9972a27abec24580f6562b929d753c239d59292ec5ef1b6fce3f83
+Description: Handtop desktop for handheld consoles
+ Metapackage: everything Handtop installs on top of Debian.
+Handtop-Changes:  Fixes for the update system, and the first update you can get without reflashing. Moving a v0.4.x card over no longer says you changed usb_f_fs_xinput.ko Going back (handtop=previous) no longer refuses some rollbacks that would work Clearer permission notes when moving over Safer package reinstalls FFmpeg rebuilt (Handtop revision 2)
+Handtop-Release: 0.5.1
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
 Version: 0.5.0
 Depends: handtop-core (= 0.5.0), handtop-desktop (= 0.5.0), handtop-video (= 0.5.0), handtop-keyring, handtop-platform-h700 (= 0.5.0)
 Filename: pool/main/h/handtop/handtop_0.5.0_all.deb
@@ -16,6 +36,24 @@ Description: Handtop desktop for handheld consoles
  Metapackage: everything Handtop installs on top of Debian.
 Handtop-Changes:  Updates without reflashing: Handtop now updates itself from Apps → Update, and v0.4.0 / v0.4.1 cards can move over with one command. New: Update app Updates survive power cuts Going back Your changes are kept Moving a v0.4.0 or v0.4.1 card over Stable and Testing Video decoding is now an update like any other Some fixes still need a new image: the boot partition (kernel, U-Boot, device tree) is never... Known limits
 Handtop-Release: 0.5.0
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-platform-h700
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.5.1
+Depends: handtop-modules-h700-7.2.0 (= 0.5.1)
+Filename: pool/main/h/handtop-platform-h700/handtop-platform-h700_0.5.1_all.deb
+Size: 808
+MD5sum: 9d376979306d5f5765e98ea2dcf34d3f
+SHA1: 6ba3b974d627a42081b6a9c163fe0bc32a1e8a70
+SHA256: f583f13b843669f21e4a87d60dd7c5e8a414bf12198d5bf2d89becaba0fff10c
+SHA512: d14fe569b389b76af76a740999f7da664dafc11e75016eb08252cd2e1d30f223bf17970578f86c04a7b8fa01a61001db3e0fc6e66a72e8c325e766320b5d5f67
+Description: Handtop: Allwinner H700 platform
+ Pulls in the kernel modules for the kernel this image has.
 Homepage: https://github.com/junsulee119/handtop
 
 Package: handtop-platform-h700
