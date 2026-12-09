@@ -1,0 +1,194 @@
+Package: handtop
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.6.1
+Depends: handtop-core (= 0.6.1), handtop-desktop (= 0.6.1), handtop-video (= 0.6.1), handtop-profiles (= 0.6.1), handtop-keyring, handtop-platform (= 0.6.1)
+Filename: pool/main/h/handtop/handtop_0.6.1_all.deb
+Size: 1020
+MD5sum: 2fcf06cccc2629564217e410f1287490
+SHA1: 870bc77cbfe75d03ef4be8ea639b7978a7001f53
+SHA256: e2883d57e06dae0d0730ee0efd2aa2901e51410cbc2ec5f3f9cee12cb5967891
+SHA512: 226e1138b4b6059a9211588d1ac3cf83a333fb9043ce8d247f2728190eaa8e339e805f9ef97b84792b12b8d8990b4be58f579c6ffecc963e9cabd7e5ba49f004
+Description: Handtop desktop for handheld consoles
+ Metapackage: everything Handtop installs on top of Debian.
+Handtop-Changes:  Fixes and small additions: games find the controller even when started in desktop mode, Moonlight sees the handheld as one controller, a Date & time app with timezones, and rotation for an... Games see the controller when started in desktop mode Moonlight sees the handheld as one controller New: Date & time Display: rotate the external monitor Fixes Known limits
+Handtop-Release: 0.6.1
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.6.0
+Depends: handtop-core (= 0.6.0), handtop-desktop (= 0.6.0), handtop-video (= 0.6.0), handtop-profiles (= 0.6.0), handtop-keyring, handtop-platform (= 0.6.0)
+Filename: pool/main/h/handtop/handtop_0.6.0_all.deb
+Size: 1056
+MD5sum: eecd1af0098bc733b6294c0febcca21f
+SHA1: dd43294fe385ebf112052b9f959f712aa55f0c61
+SHA256: c7d1ad9e6248e585e11e6ed7987d05f5aaad073785241c4a2f07c65af3f0aae8
+SHA512: e05142565d0c2bdea13ea1a3a2682e2e67d00aefde31118bd5fb7077bc66ef560ac233f3b6482160ed3056fe7a415fa4c3ddb3769a28c956b73f34def931e775
+Description: Handtop desktop for handheld consoles
+ Metapackage: everything Handtop installs on top of Debian.
+Handtop-Changes:  Handtop starts running on other handhelds: the RG35XX SP, RG40XX V and RG CubeXX get their first images, waiting for testers. Plus the Reporter app, and a Christmas theme with snow. New: other handhelds, "Test required" Every part of the desktop follows the real screen size New: Reporter New theme: Christmas Eve Christmas snow FFmpeg 7.1.6 Fixes Known limits
+Handtop-Release: 0.6.0
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.5.1
+Depends: handtop-core (= 0.5.1), handtop-desktop (= 0.5.1), handtop-video (= 0.5.1), handtop-keyring, handtop-platform-h700 (= 0.5.1)
+Filename: pool/main/h/handtop/handtop_0.5.1_all.deb
+Size: 1060
+MD5sum: 4d3d6e42f3913cb8fb3bbe3abfc38888
+SHA1: d475b79b842af7866c056b8ac7dd0525221465b7
+SHA256: abdeeb91ad7f5fd94852867a14c53968b8776dd46cbc67d253f32aecd974fa2d
+SHA512: 6f98ea28de9c63da74080650e8c50f44e70420b4b673d13e11531f662d25df96c36a92844a9972a27abec24580f6562b929d753c239d59292ec5ef1b6fce3f83
+Description: Handtop desktop for handheld consoles
+ Metapackage: everything Handtop installs on top of Debian.
+Handtop-Changes:  Fixes for the update system, and the first update you can get without reflashing. Moving a v0.4.x card over no longer says you changed usb_f_fs_xinput.ko Going back (handtop=previous) no longer refuses some rollbacks that would work Clearer permission notes when moving over Safer package reinstalls FFmpeg rebuilt (Handtop revision 2)
+Handtop-Release: 0.5.1
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.5.0
+Depends: handtop-core (= 0.5.0), handtop-desktop (= 0.5.0), handtop-video (= 0.5.0), handtop-keyring, handtop-platform-h700 (= 0.5.0)
+Filename: pool/main/h/handtop/handtop_0.5.0_all.deb
+Size: 1112
+MD5sum: 7e2efb848762d74d5c1d73c4e7ed24b7
+SHA1: 18a1890d20e5f630b92954c3397b6a9f695bb565
+SHA256: c33bf02b42ce2f095324b734119b3a746c3f5713af6ed98fd1b80b1b788555a0
+SHA512: 2d2b15d0d2a091d2c809a58f2c3cdd9703ed75fc1b523ef3d73d2dcdf6e3513a8de2a783aaa9fc659712f1937dba79b64b4ec5052b757df0d2f5965dce076e7c
+Description: Handtop desktop for handheld consoles
+ Metapackage: everything Handtop installs on top of Debian.
+Handtop-Changes:  Updates without reflashing: Handtop now updates itself from Apps → Update, and v0.4.0 / v0.4.1 cards can move over with one command. New: Update app Updates survive power cuts Going back Your changes are kept Moving a v0.4.0 or v0.4.1 card over Stable and Testing Video decoding is now an update like any other Some fixes still need a new image: the boot partition (kernel, U-Boot, device tree) is never... Known limits
+Handtop-Release: 0.5.0
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-platform-h700
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.6.1
+Provides: handtop-platform (= 0.6.1)
+Depends: handtop-modules-h700-7.2.0 (= 0.6.1)
+Conflicts: handtop-platform
+Filename: pool/main/h/handtop-platform-h700/handtop-platform-h700_0.6.1_all.deb
+Size: 828
+MD5sum: 57b8a81f2a36f83329eec5175a904a5f
+SHA1: f271b184b2bce1c6b02c19d4fb9cb714968733b0
+SHA256: 97c615dedad245c22083aa8168ef6cc766e40e4b3c5daa1de27980432fb276dc
+SHA512: 9b7cdd3c3bd2f15692145bbdaba1076a18f97492c2760812c162da21b168a04193c41134a8f516d335f536eff7242e4c3d459355b94e15f75201dbdebc0e7982
+Description: Handtop: Allwinner H700 platform
+ Pulls in the kernel modules for the kernel this image has.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-platform-h700
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.6.0
+Provides: handtop-platform (= 0.6.0)
+Depends: handtop-modules-h700-7.2.0 (= 0.6.0)
+Conflicts: handtop-platform
+Filename: pool/main/h/handtop-platform-h700/handtop-platform-h700_0.6.0_all.deb
+Size: 828
+MD5sum: df50ff85eacd4cadbeecf5e86c88f8bc
+SHA1: ac5f09e7e8d8891a563c6ef7299ad5ca558c298d
+SHA256: b8cb0f578cf37356b7950c3f0568e63cec717b6f294d287c889c2b94e01f5fd8
+SHA512: 69081daf2209b71758dcb78629076a0522b6b9e10be620cb2264cda71fd3ccdcd682060fa61b00d50b5bc6662f9d370c269aeaae86a89f52129451ead1e9e68d
+Description: Handtop: Allwinner H700 platform
+ Pulls in the kernel modules for the kernel this image has.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-platform-h700
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.5.1
+Depends: handtop-modules-h700-7.2.0 (= 0.5.1)
+Filename: pool/main/h/handtop-platform-h700/handtop-platform-h700_0.5.1_all.deb
+Size: 808
+MD5sum: 9d376979306d5f5765e98ea2dcf34d3f
+SHA1: 6ba3b974d627a42081b6a9c163fe0bc32a1e8a70
+SHA256: f583f13b843669f21e4a87d60dd7c5e8a414bf12198d5bf2d89becaba0fff10c
+SHA512: d14fe569b389b76af76a740999f7da664dafc11e75016eb08252cd2e1d30f223bf17970578f86c04a7b8fa01a61001db3e0fc6e66a72e8c325e766320b5d5f67
+Description: Handtop: Allwinner H700 platform
+ Pulls in the kernel modules for the kernel this image has.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-platform-h700
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.5.0
+Depends: handtop-modules-h700-7.2.0 (= 0.5.0)
+Filename: pool/main/h/handtop-platform-h700/handtop-platform-h700_0.5.0_all.deb
+Size: 804
+MD5sum: b54533b8049dc116971662019dee4523
+SHA1: 834d658c1ee6857b9d906a65e034d9a79ec85ca3
+SHA256: 8f347160b5e6dffc73d7e328611673ff41e56514568da0fe3e2fd5ea1d1ab9f4
+SHA512: ed91e463b57f13328a3bbbb26936828de5944fe9b1628a506e573237001d2f2ff47c570787acf5e7e1cfd21b016ddd9853798cf75cd704fbdb54fdcef3b3dec3
+Description: Handtop: Allwinner H700 platform
+ Pulls in the kernel modules for the kernel this image has.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-profiles
+Priority: optional
+Section: misc
+Installed-Size: 39
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.6.1
+Depends: python3 (>= 3.11)
+Filename: pool/main/h/handtop-profiles/handtop-profiles_0.6.1_all.deb
+Size: 11012
+MD5sum: f7f1092cf81cc9fc1b09a91b4ecab62b
+SHA1: 684da379b0079c42d9229ba941628dd8c52cfe31
+SHA256: 39b37f734ac5576abd0f1b389c1f2d6b7df38bca190d796deb21a8977e45b30f
+SHA512: 949037fa3fe2f5b89741129df71cf6cb92eacdaafe7911604e3160bdfca3074b80f2c429ead5a90144700e7de4fe7a500d21e7f471268d35ddb7d461445d9642
+Description: Handtop: platform and model profiles
+ Platform and model descriptions for Handtop handhelds, with the Python
+ profile reader and command-line interface.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-profiles
+Priority: optional
+Section: misc
+Installed-Size: 39
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.6.0
+Depends: python3 (>= 3.11)
+Filename: pool/main/h/handtop-profiles/handtop-profiles_0.6.0_all.deb
+Size: 11012
+MD5sum: 41b574176a7936908d8e196400178806
+SHA1: 4ae75b0e109ffbd5c0b33398abbfc4ce02c45317
+SHA256: 0861e41b81a0b986434516a1754880fe68fadce1bd217f826f7e6cba38c5bc32
+SHA512: 535ac341440900aace0be72550f1a9e33ad7bdf5880b90cc1677ceaea474bf79373e455533f984363a13a817d289caf27ebd55a1bd65f4209cff34ba4396d862
+Description: Handtop: platform and model profiles
+ Platform and model descriptions for Handtop handhelds, with the Python
+ profile reader and command-line interface.
+Homepage: https://github.com/junsulee119/handtop
+
