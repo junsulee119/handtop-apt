@@ -1,6 +1,38 @@
 Package: ffmpeg
 Priority: optional
 Section: video
+Installed-Size: 2119
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavcodec61 (>= 7:7.1.6), libavdevice61 (>= 7:7.1.6), libavfilter10 (>= 7:7.1.6), libavformat61 (>= 7:7.1.6), libavutil59 (>= 7:7.1.6), libpostproc58 (>= 7:7.1.6), libswresample5 (>= 7:7.1.6), libswscale8 (>= 7:7.1.6), libc6 (>= 2.41)
+Filename: pool/main/f/ffmpeg/ffmpeg_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 1624904
+MD5sum: fafb59d3fc966edbc63fff15d53f48a6
+SHA1: 9b79712c872894c2e129c18bb86b61488f5592dd
+SHA256: 02ca9443bc48f8b77ec9c563a4d858c02c66a25296f10d58cac742e8e49c0e2c
+SHA512: fad75129ed6d43ad9de85e14f0f8f618f49e229f2ca8f22caada4d0da616632eed676b7349f05e780423173e06366ccf3176f464d874e79fbc062d2317dc2859
+Description: Tools for transcoding, streaming and playing of multimedia files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This package contains:
+  * ffmpeg: a command line tool to convert multimedia files between formats
+  * ffplay: a simple media player based on SDL and the FFmpeg libraries
+  * ffprobe: a simple multimedia stream analyzer
+  * qt-faststart: a utility to rearrange Quicktime files
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: foreign
+
+Package: ffmpeg
+Priority: optional
+Section: video
 Installed-Size: 2092
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: arm64
@@ -68,6 +100,26 @@ Section: metapackages
 Installed-Size: 1
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: all
+Version: 0.6.0
+Depends: handtop-core (= 0.6.0), handtop-desktop (= 0.6.0), handtop-video (= 0.6.0), handtop-profiles (= 0.6.0), handtop-keyring, handtop-platform (= 0.6.0)
+Filename: pool/main/h/handtop/handtop_0.6.0_all.deb
+Size: 1056
+MD5sum: eecd1af0098bc733b6294c0febcca21f
+SHA1: dd43294fe385ebf112052b9f959f712aa55f0c61
+SHA256: c7d1ad9e6248e585e11e6ed7987d05f5aaad073785241c4a2f07c65af3f0aae8
+SHA512: e05142565d0c2bdea13ea1a3a2682e2e67d00aefde31118bd5fb7077bc66ef560ac233f3b6482160ed3056fe7a415fa4c3ddb3769a28c956b73f34def931e775
+Description: Handtop desktop for handheld consoles
+ Metapackage: everything Handtop installs on top of Debian.
+Handtop-Changes:  Handtop starts running on other handhelds: the RG35XX SP, RG40XX V and RG CubeXX get their first images, waiting for testers. Plus the Reporter app, and a Christmas theme with snow. New: other handhelds, "Test required" Every part of the desktop follows the real screen size New: Reporter New theme: Christmas Eve Christmas snow FFmpeg 7.1.6 Fixes Known limits
+Handtop-Release: 0.6.0
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
 Version: 0.5.1
 Depends: handtop-core (= 0.5.1), handtop-desktop (= 0.5.1), handtop-video (= 0.5.1), handtop-keyring, handtop-platform-h700 (= 0.5.1)
 Filename: pool/main/h/handtop/handtop_0.5.1_all.deb
@@ -100,6 +152,26 @@ Description: Handtop desktop for handheld consoles
  Metapackage: everything Handtop installs on top of Debian.
 Handtop-Changes:  Updates without reflashing: Handtop now updates itself from Apps → Update, and v0.4.0 / v0.4.1 cards can move over with one command. New: Update app Updates survive power cuts Going back Your changes are kept Moving a v0.4.0 or v0.4.1 card over Stable and Testing Video decoding is now an update like any other Some fixes still need a new image: the boot partition (kernel, U-Boot, device tree) is never... Known limits
 Handtop-Release: 0.5.0
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-core
+Priority: optional
+Section: misc
+Installed-Size: 1324
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Version: 0.6.0
+Depends: systemd-timesyncd, libpam-systemd, dbus-user-session, polkitd, sudo, bash-completion, less, nano, micro, htop, git, curl, wget, xz-utils, unzip, file, usbutils, evtest, alsa-utils, rfkill, iw, wireless-regdb, zram-tools, openssh-server, openssh-client, tmux, mosh, network-manager, wpasupplicant, bluez, python3, python3-venv, pipx, python3-evdev, python3-dbus, cloud-guest-utils
+Filename: pool/main/h/handtop-core/handtop-core_0.6.0_arm64.deb
+Size: 262840
+MD5sum: 6dde0150ec6c2d2a9413520a1659b7e7
+SHA1: b208184b3bdbed55a03be32b71ec3d22f52a2a0d
+SHA256: bc85574ca770e77aa65d1ffa15e670fd3d19c43a95354816f0b35e41961922f9
+SHA512: b1dc95a0647c676ed49648dd9f98d37f023d3ec8a528e8a3dc0d7387ca473f955e173b735dd8173fefa1518dec84683933bd2ff3357dd99d66f1eca166ba5d41
+Description: Handtop: input daemon, Controls, system services and helpers
+ Hardware-facing part of Handtop for H700 handhelds: the input daemon and its
+ Controls app, hardware set-up, panel and Bluetooth checks, External Controller
+ services, session scripts, udev rules, sudoers and polkit rules.
 Homepage: https://github.com/junsulee119/handtop
 
 Package: handtop-core
@@ -140,6 +212,26 @@ Description: Handtop: input daemon, Controls, system services and helpers
  Hardware-facing part of Handtop for H700 handhelds: the input daemon and its
  Controls app, hardware set-up, panel and Bluetooth checks, External Controller
  services, session scripts, udev rules, sudoers and polkit rules.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-desktop
+Priority: optional
+Section: misc
+Installed-Size: 49813
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Version: 0.6.0
+Depends: handtop-core (= 0.6.0), libgl1-mesa-dri, libegl1, libgles2, pipewire, pipewire-pulse, pipewire-alsa, wireplumber, pavucontrol, labwc, xwayland, waybar, wlogout, mako-notifier, swaybg, xdg-utils, shared-mime-info, desktop-file-utils, wl-clipboard, qrencode, wlrctl, grim, slurp, brightnessctl, swayidle, network-manager-gnome, lxpolkit, blueman, foot, thunar, udisks2, gvfs, exfatprogs, dosfstools, eject, mousepad, chromium, ristretto, tumbler, imv, qpdfview, mpv, python3-mpv, libva2, libva-drm2, xarchiver, adwaita-icon-theme, fonts-noto-core, fonts-noto-cjk, fonts-noto-color-emoji, kanshi, wlr-randr, wlopm, libglib2.0-bin, python3-gi, gir1.2-gtk-3.0, gir1.2-gtklayershell-0.1, libnotify-bin
+Filename: pool/main/h/handtop-desktop/handtop-desktop_0.6.0_arm64.deb
+Size: 9048752
+MD5sum: 548d2b1ba0dd2bdfa99a4b085cf41d81
+SHA1: 1156b17c14de51036c6f7289d13c044a36fa2827
+SHA256: 77dfab052535f0c5c40ac62aad4fd21e1af9190f81aad4e9457ceabfcee36133
+SHA512: 141662ae6554361078d43c609ac9044967ab13230a88a5268a3c9f0983df62d64d69b4afde6195cd921ed8151d46d4a97f93ad8267751f92b5e8ffc2aa78c74a
+Description: Handtop: desktop look, themes and apps
+ The Handtop desktop: labwc, Waybar, drawer and power-menu configuration, the theme
+ system and nine built-in themes, icons and cursors, the media apps, the
+ volume and brightness bar, the boot screen and nwg-drawer.
 Homepage: https://github.com/junsulee119/handtop
 
 Package: handtop-desktop
@@ -188,6 +280,25 @@ Section: misc
 Installed-Size: 3
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: arm64
+Version: 0.6.0
+Filename: pool/main/h/handtop-keyring/handtop-keyring_0.6.0_arm64.deb
+Size: 2544
+MD5sum: 03a11bb1b5e9e2ef1923627262b563d6
+SHA1: d4d9259c28d97c25a1def83306789f9db9b9669f
+SHA256: 0890f2ecc4c1c6ef1190a5e3879e89c353ebd666a3eaae884420d68c7f6b4e8a
+SHA512: 8ec46aafcbac83341e82f7c5ccb422bd59806199d305ea6a8197840811ba9f987a03f5d255529a603f553b318752d15ec524209a0f45b0bb8f7193a803305871
+Description: Handtop: archive key, package source and FFmpeg pin
+ The public key Handtop's package archive is signed with, the source entry for
+ https://junsulee119.github.io/handtop-apt and the pin that keeps Handtop's FFmpeg
+ build (and Handtop's packages) ahead of Debian's.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-keyring
+Priority: optional
+Section: misc
+Installed-Size: 3
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
 Version: 0.5.1
 Filename: pool/main/h/handtop-keyring/handtop-keyring_0.5.1_arm64.deb
 Size: 2544
@@ -218,6 +329,27 @@ Description: Handtop: archive key, package source and FFmpeg pin
  The public key Handtop's package archive is signed with, the source entry for
  https://junsulee119.github.io/handtop-apt and the pin that keeps Handtop's FFmpeg
  build (and Handtop's packages) ahead of Debian's.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-modules-h700-7.2.0
+Priority: optional
+Section: kernel
+Installed-Size: 235
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Version: 0.6.0
+Filename: pool/main/h/handtop-modules-h700-7.2.0/handtop-modules-h700-7.2.0_0.6.0_arm64.deb
+Size: 63356
+MD5sum: 974b0df98287867780914e466e040d80
+SHA1: 0b6906081b09483fbcc373d131cdcbc8fbbfc796
+SHA256: aae7c4d3b9ddc73092a20a4e20effc246c2fb60b8f6a9d40f7e55a92697426d0
+SHA512: a03756d7b154270e7b5c8fb2be13310361106aa2a8950f5bc312b1327fb1580216ab2a4d92354f23b2cae07ac7dcb1e1897daa3e82b6264a25156921cd3c5b93
+Description: Handtop: kernel modules for ROCKNIX's H700 kernel 7.2.0
+ Video decoder (Cedrus, VP9 helper), wired Xbox 360 controller function, uhid for
+ Bluetooth LE input, and the gamepad driver with Handtop's vibration fix, built for
+ kernel 7.2.0 (KERNEL sha256 a349c7239839093f47dd75ebcde7a20796b84aed742e13b9c400fed7edbfadb3).
+Handtop-Kernel-Release: 7.2.0
+Handtop-Kernel-Sha256: a349c7239839093f47dd75ebcde7a20796b84aed742e13b9c400fed7edbfadb3
 Homepage: https://github.com/junsulee119/handtop
 
 Package: handtop-modules-h700-7.2.0
@@ -268,6 +400,26 @@ Section: metapackages
 Installed-Size: 1
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: all
+Version: 0.6.0
+Provides: handtop-platform (= 0.6.0)
+Depends: handtop-modules-h700-7.2.0 (= 0.6.0)
+Conflicts: handtop-platform
+Filename: pool/main/h/handtop-platform-h700/handtop-platform-h700_0.6.0_all.deb
+Size: 828
+MD5sum: df50ff85eacd4cadbeecf5e86c88f8bc
+SHA1: ac5f09e7e8d8891a563c6ef7299ad5ca558c298d
+SHA256: b8cb0f578cf37356b7950c3f0568e63cec717b6f294d287c889c2b94e01f5fd8
+SHA512: 69081daf2209b71758dcb78629076a0522b6b9e10be620cb2264cda71fd3ccdcd682060fa61b00d50b5bc6662f9d370c269aeaae86a89f52129451ead1e9e68d
+Description: Handtop: Allwinner H700 platform
+ Pulls in the kernel modules for the kernel this image has.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-platform-h700
+Priority: optional
+Section: metapackages
+Installed-Size: 1
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
 Version: 0.5.1
 Depends: handtop-modules-h700-7.2.0 (= 0.5.1)
 Filename: pool/main/h/handtop-platform-h700/handtop-platform-h700_0.5.1_all.deb
@@ -296,6 +448,44 @@ SHA256: 8f347160b5e6dffc73d7e328611673ff41e56514568da0fe3e2fd5ea1d1ab9f4
 SHA512: ed91e463b57f13328a3bbbb26936828de5944fe9b1628a506e573237001d2f2ff47c570787acf5e7e1cfd21b016ddd9853798cf75cd704fbdb54fdcef3b3dec3
 Description: Handtop: Allwinner H700 platform
  Pulls in the kernel modules for the kernel this image has.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-profiles
+Priority: optional
+Section: misc
+Installed-Size: 39
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: all
+Version: 0.6.0
+Depends: python3 (>= 3.11)
+Filename: pool/main/h/handtop-profiles/handtop-profiles_0.6.0_all.deb
+Size: 11012
+MD5sum: 41b574176a7936908d8e196400178806
+SHA1: 4ae75b0e109ffbd5c0b33398abbfc4ce02c45317
+SHA256: 0861e41b81a0b986434516a1754880fe68fadce1bd217f826f7e6cba38c5bc32
+SHA512: 535ac341440900aace0be72550f1a9e33ad7bdf5880b90cc1677ceaea474bf79373e455533f984363a13a817d289caf27ebd55a1bd65f4209cff34ba4396d862
+Description: Handtop: platform and model profiles
+ Platform and model descriptions for Handtop handhelds, with the Python
+ profile reader and command-line interface.
+Homepage: https://github.com/junsulee119/handtop
+
+Package: handtop-video
+Priority: optional
+Section: misc
+Installed-Size: 861
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Version: 0.6.0
+Depends: libva2, libavcodec61 (= 7:7.1.6-0+deb13u1+handtop1), libavdevice61 (= 7:7.1.6-0+deb13u1+handtop1), libavfilter10 (= 7:7.1.6-0+deb13u1+handtop1), libavformat61 (= 7:7.1.6-0+deb13u1+handtop1), libavutil59 (= 7:7.1.6-0+deb13u1+handtop1), libpostproc58 (= 7:7.1.6-0+deb13u1+handtop1), libswresample5 (= 7:7.1.6-0+deb13u1+handtop1), libswscale8 (= 7:7.1.6-0+deb13u1+handtop1), ffmpeg (= 7:7.1.6-0+deb13u1+handtop1)
+Filename: pool/main/h/handtop-video/handtop-video_0.6.0_arm64.deb
+Size: 259600
+MD5sum: 27cff571451b80b26befb5988398f617
+SHA1: fa5b1052303bbf0cd64b9826b219a21b3b235dfb
+SHA256: 13df1e5fd542426fc270e042623c48692aeea68ad1c90a0cab6281c6b6ab353a
+SHA512: 263436adb6d2dd4bd4b1d203eefe2b6463c578a82d08b593aa4b5cfd5f21a4d12dc14bed1cf1cf0011365d21d7cb9968ff93abf2f51b79a922d7388e0fce8598
+Description: Handtop: hardware video decoding
+ The VA-API driver for Allwinner's video engine (v4l2-request) and the exact
+ FFmpeg build with the V4L2 request API decoders that Handtop was tested with.
 Homepage: https://github.com/junsulee119/handtop
 
 Package: handtop-video
@@ -335,6 +525,42 @@ Description: Handtop: hardware video decoding
  The VA-API driver for Allwinner's video engine (v4l2-request) and the exact
  FFmpeg build with the V4L2 request API decoders that Handtop was tested with.
 Homepage: https://github.com/junsulee119/handtop
+
+Package: libavcodec-dev
+Priority: optional
+Section: libdevel
+Installed-Size: 370
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavcodec61 (= 7:7.1.6-0+deb13u1+handtop1), libavutil-dev (= 7:7.1.6-0+deb13u1+handtop1), libswresample-dev (= 7:7.1.6-0+deb13u1+handtop1)
+Filename: pool/main/f/ffmpeg/libavcodec-dev_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 146712
+MD5sum: 1e5757cba277be31554e4e55388dedfc
+SHA1: b4788e728715cb9e966f8b5eead88c45ad14e541
+SHA256: 90c05d658c58c67886ada333ea1601170c26f1e3001ce81e499c16ddc904c327
+SHA512: 5f4d3c45121ccf245811e0d1edcb8f7e76c0546257d1f6f0fc7290640c059be942feb0c1c8ad4b81ea519cf8d3df2786260965ab758cadb94911d531361a09b2
+Description: FFmpeg library with de/encoders for audio/video codecs - development files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic encoding/decoding framework and
+ contains multiple decoders and encoders for audio, video and subtitle streams,
+ and several bitstream filters.
+ .
+ The shared architecture provides various services ranging from bit stream I/O
+ to DSP optimizations, and makes it suitable for implementing robust and fast
+ codecs as well as for experimentation.
+ .
+ This package contains the development files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
 
 Package: libavcodec-dev
 Priority: optional
@@ -404,6 +630,42 @@ Description: FFmpeg library with de/encoders for audio/video codecs - developmen
  This package contains the development files.
  .
  Handtop build: Debian's ffmpeg 7:7.1.5-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libavcodec61
+Priority: optional
+Section: libs
+Installed-Size: 12993
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavutil59 (= 7:7.1.6-0+deb13u1+handtop1), libswresample5 (>= 7:7.1.6), libc6 (>= 2.41), libdav1d7 (>= 1.5.1), libmp3lame0 (>= 3.100), libopus0 (>= 1.5.2), libva2 (>= 2.22.0), libvorbis0a (>= 1.3.7), libvorbisenc2 (>= 1.3.7), libvpx9 (>= 1.15.0), libx264-164 (>= 2:0.164.3108+git31e19f9), zlib1g (>= 1:1.2.3.3.dfsg-1)
+Filename: pool/main/f/ffmpeg/libavcodec61_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 5112988
+MD5sum: 717525d0afb3596fc3b0ab7f77cb88a6
+SHA1: 569f9f1b70d8c7653a7ee8fef11f38fbc18ad2aa
+SHA256: 791fdf3853ffae3bf031c4950d09ddc9e3874a163ba740264deabb49ec3416bf
+SHA512: 16cd3f193d0109e7764a47f573bd5d296a3e9e61c72795900878cb5cb4400d856faf2a1f7ace5f8a102b7ff2762515018a533f88ee6723b72428923e5183ceb5
+Description: FFmpeg library with de/encoders for audio/video codecs - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic encoding/decoding framework and
+ contains multiple decoders and encoders for audio, video and subtitle streams,
+ and several bitstream filters.
+ .
+ The shared architecture provides various services ranging from bit stream I/O
+ to DSP optimizations, and makes it suitable for implementing robust and fast
+ codecs as well as for experimentation.
+ .
+ This package contains the runtime files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
  hardware decoders for Allwinner's video engine (Cedrus).
 Homepage: https://ffmpeg.org/
 Multi-Arch: same
@@ -483,6 +745,38 @@ Multi-Arch: same
 Package: libavdevice-dev
 Priority: optional
 Section: libdevel
+Installed-Size: 134
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavcodec-dev (= 7:7.1.6-0+deb13u1+handtop1), libavdevice61 (= 7:7.1.6-0+deb13u1+handtop1), libavfilter-dev (= 7:7.1.6-0+deb13u1+handtop1), libavformat-dev (= 7:7.1.6-0+deb13u1+handtop1), libavutil-dev (= 7:7.1.6-0+deb13u1+handtop1), libpostproc-dev (= 7:7.1.6-0+deb13u1+handtop1), libswscale-dev (= 7:7.1.6-0+deb13u1+handtop1), libswresample-dev (= 7:7.1.6-0+deb13u1+handtop1)
+Filename: pool/main/f/ffmpeg/libavdevice-dev_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 96452
+MD5sum: 780ad54cfe10da067446185e477cf9f7
+SHA1: 0cbe54c4b0d1e3e47ade5b1b90719ea232087601
+SHA256: a4039be7e3b5d59c5c90b57bc1342c1bac1f42c0b0e81b215fe2abd569bce89f
+SHA512: 795fabff1878536f2e8fa964f805cce6a8dfb0b7899bf9dd7712108bd89636dc5cd254f76bdfa49e5d53d4365d2d6912080dbab435fcbcfadc6918b29fd1e7ce
+Description: FFmpeg library for handling input and output devices - development files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic framework for grabbing from and rendering to
+ many common multimedia input/output devices, and supports several input and
+ output devices, including Video4Linux2, VfW, DShow, and ALSA.
+ .
+ This package contains the development files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libavdevice-dev
+Priority: optional
+Section: libdevel
 Installed-Size: 108
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: arm64
@@ -540,6 +834,38 @@ Description: FFmpeg library for handling input and output devices - development 
  This package contains the development files.
  .
  Handtop build: Debian's ffmpeg 7:7.1.5-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libavdevice61
+Priority: optional
+Section: libs
+Installed-Size: 249
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavcodec61 (>= 7:7.1.6), libavfilter10 (>= 7:7.1.6), libavformat61 (= 7:7.1.6-0+deb13u1+handtop1), libavutil59 (= 7:7.1.6-0+deb13u1+handtop1), libc6 (>= 2.41), libdrm2 (>= 2.4.89), libxcb1 (>= 1.12)
+Filename: pool/main/f/ffmpeg/libavdevice61_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 117780
+MD5sum: 4d4a90357716e4fcc1fd1fed22284a5c
+SHA1: 74b7858f82ac376eceaa3ca71c9410c743c7e543
+SHA256: 20503b771c001ac7b174a061bf7671a8b010a267ed213d8fe2ef5865f9bfc632
+SHA512: 917c448c6afb0fe0960e1503337ceb2b8b1ff1575f022260919c0b919ab4812b62941c44f633513765716eb650bc4b26edcc3405421a9c7f2eeb5dd56dd8b5ae
+Description: FFmpeg library for handling input and output devices - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic framework for grabbing from and rendering to
+ many common multimedia input/output devices, and supports several input and
+ output devices, including Video4Linux2, VfW, DShow, and ALSA.
+ .
+ This package contains the runtime files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
  hardware decoders for Allwinner's video engine (Cedrus).
 Homepage: https://ffmpeg.org/
 Multi-Arch: same
@@ -611,6 +937,37 @@ Multi-Arch: same
 Package: libavfilter-dev
 Priority: optional
 Section: libdevel
+Installed-Size: 187
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavcodec-dev (= 7:7.1.6-0+deb13u1+handtop1), libavfilter10 (= 7:7.1.6-0+deb13u1+handtop1), libavformat-dev (= 7:7.1.6-0+deb13u1+handtop1), libavutil-dev (= 7:7.1.6-0+deb13u1+handtop1), libpostproc-dev (= 7:7.1.6-0+deb13u1+handtop1), libswresample-dev (= 7:7.1.6-0+deb13u1+handtop1), libswscale-dev (= 7:7.1.6-0+deb13u1+handtop1)
+Filename: pool/main/f/ffmpeg/libavfilter-dev_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 107928
+MD5sum: e1d71a8257574a334da1610d94d7666b
+SHA1: 316fb4362b31becfb5e1924a9019a177e3c544a9
+SHA256: 6eb0f8092764b8e8beb692876be7dcf6a713f90727f38210b2782f70d5cf0e1c
+SHA512: dda6b2118789cd5a3cff6cd47e99ce07b82e813b34c238171b2021eee83b11fa949088a50ba295e28152c224ec599a63228a4183ff0d521c7a4ea96accf545fe
+Description: FFmpeg library containing media filters - development files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic audio/video filtering framework containing
+ several filters, sources and sinks.
+ .
+ This package contains the development files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libavfilter-dev
+Priority: optional
+Section: libdevel
 Installed-Size: 161
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: arm64
@@ -673,6 +1030,37 @@ Multi-Arch: same
 Package: libavfilter10
 Priority: optional
 Section: libs
+Installed-Size: 4348
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavcodec61 (= 7:7.1.6-0+deb13u1+handtop1), libavformat61 (>= 7:7.1.6), libavutil59 (= 7:7.1.6-0+deb13u1+handtop1), libpostproc58 (>= 7:7.1.6), libswresample5 (>= 7:7.1.6), libswscale8 (>= 7:7.1.6), libc6 (>= 2.41), libass9 (>= 1:0.17.3), libfreetype6 (>= 2.13), libva2 (>= 2.22.0)
+Filename: pool/main/f/ffmpeg/libavfilter10_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 1406124
+MD5sum: 3cf9b4d59ee50473ec62f851ae0b55fb
+SHA1: 420a0c7ed775a951fddc5c929800c69c72281add
+SHA256: 7474c3101197e75841a5690bee1922eb1ae53a357530f9f29e3a5f27954fb704
+SHA512: 309007519e30aa735a15b266c3bbcc67db3e5eb2b1366035de883990ab168f49f099bf310b9938cdbd36a798c2f038ff9b53bb93a5d27c51c0e350c2a6a24279
+Description: FFmpeg library containing media filters - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic audio/video filtering framework containing
+ several filters, sources and sinks.
+ .
+ This package contains the runtime files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libavfilter10
+Priority: optional
+Section: libs
 Installed-Size: 4321
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: arm64
@@ -728,6 +1116,39 @@ Description: FFmpeg library containing media filters - runtime files
  This package contains the runtime files.
  .
  Handtop build: Debian's ffmpeg 7:7.1.5-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libavformat-dev
+Priority: optional
+Section: libdevel
+Installed-Size: 269
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavcodec-dev (= 7:7.1.6-0+deb13u1+handtop1), libavformat61 (= 7:7.1.6-0+deb13u1+handtop1), libavutil-dev (= 7:7.1.6-0+deb13u1+handtop1), libswresample-dev (= 7:7.1.6-0+deb13u1+handtop1)
+Filename: pool/main/f/ffmpeg/libavformat-dev_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 127012
+MD5sum: 7290a6c143d1bef1ef187eae9c4d7bed
+SHA1: 0435d51015315c3806395b311722f9f8317ed681
+SHA256: 571da6922be27d5e6be60326b441f9cf8a4a9ab8f6b2024cdf4d3638001cb17c
+SHA512: 2d3bb90f0583ed237020c43a98aa8e073af17b0b31806b5087786c35dc59f16d6eb4e63c308a039a0e82905ce894ca3330390a4926cea72be315fdf630d40494
+Description: FFmpeg library with (de)muxers for multimedia containers - development files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic framework for multiplexing and demultiplexing
+ (muxing and demuxing) audio, video and subtitle streams. It encompasses
+ multiple muxers and demuxers for multimedia container formats. It also
+ supports several input and output protocols to access a media resource.
+ .
+ This package contains the development files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
  hardware decoders for Allwinner's video engine (Cedrus).
 Homepage: https://ffmpeg.org/
 Multi-Arch: same
@@ -801,6 +1222,39 @@ Multi-Arch: same
 Package: libavformat61
 Priority: optional
 Section: libs
+Installed-Size: 2812
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavcodec61 (= 7:7.1.6-0+deb13u1+handtop1), libavutil59 (= 7:7.1.6-0+deb13u1+handtop1), libc6 (>= 2.41), libbz2-1.0, libgnutls30t64 (>= 3.7.0-0), libxml2 (>= 2.9.11), zlib1g (>= 1:1.2.3.3.dfsg-1)
+Filename: pool/main/f/ffmpeg/libavformat61_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 1114692
+MD5sum: e4a687f464795bf2f204dadb05419cb6
+SHA1: 7de002898bd4b4524cbff2b10f0c326d5f14cb6b
+SHA256: 95d32be733b2569b91667a6a50c764c7e061dbe0af0c519919fe1900800ad36f
+SHA512: 8278ece59940210fc140dddbac4aadff171f2415c089d74e997243282b3938b6cce8dc8445df90ab6c1f24110c324b5b0ec8f24ec46378e815bd5bc80dd598d6
+Description: FFmpeg library with (de)muxers for multimedia containers - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides a generic framework for multiplexing and demultiplexing
+ (muxing and demuxing) audio, video and subtitle streams. It encompasses
+ multiple muxers and demuxers for multimedia container formats. It also
+ supports several input and output protocols to access a media resource.
+ .
+ This package contains the runtime files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libavformat61
+Priority: optional
+Section: libs
 Installed-Size: 2786
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: arm64
@@ -860,6 +1314,41 @@ Description: FFmpeg library with (de)muxers for multimedia containers - runtime 
  This package contains the runtime files.
  .
  Handtop build: Debian's ffmpeg 7:7.1.5-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libavutil-dev
+Priority: optional
+Section: libdevel
+Installed-Size: 812
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavutil59 (= 7:7.1.6-0+deb13u1+handtop1)
+Filename: pool/main/f/ffmpeg/libavutil-dev_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 222104
+MD5sum: d5b4512deb74b79031dca0e7a7da8ed0
+SHA1: 563246084a5a287413448bb40a257fc02b839440
+SHA256: 14bcbbed345ec7c5217757ec8b1f4d8e0f8a2cfec7a4932c07b6089eefd8eb7f
+SHA512: 49dc4e0325031af3354af04baf77863da87caf01983f642b2c7d49190cb91b48da6a2fd617aa63d0569dafcc1ca0725cf3ae0b0415dbc7c754e6ee792060f32a
+Description: FFmpeg library with functions for simplifying programming - development files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library is a utility library to aid portable multimedia programming.
+ It contains safe portable string functions, random number generators, data
+ structures, additional mathematics functions, cryptography and multimedia
+ related functionality (like enumerations for pixel and sample formats).
+ It is not a library for code needed by both libavcodec and libavformat.
+ The goal for this library is to be modular, small, efficient and useful.
+ .
+ This package contains the development files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
  hardware decoders for Allwinner's video engine (Cedrus).
 Homepage: https://ffmpeg.org/
 Multi-Arch: same
@@ -937,6 +1426,41 @@ Multi-Arch: same
 Package: libavutil59
 Priority: optional
 Section: libs
+Installed-Size: 956
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libc6 (>= 2.41), libx11-6 (>= 2:1.6.0), libdrm2 (>= 2.4.89), libudev1 (>= 257.13), libva-drm2 (>= 2.22.0), libva-x11-2 (>= 2.22.0), libva2 (>= 2.22.0), libvdpau1 (>= 1.5)
+Filename: pool/main/f/ffmpeg/libavutil59_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 372380
+MD5sum: 03cecbb8486f89279f6f188b5340b5e3
+SHA1: 0984c1dcd04b01f51ca4bf2867e76e16ddca7180
+SHA256: c28946f32e7f49f58c4c8b156dcb3dc3b378f8745d01a314f5c2e8b930a3e5a9
+SHA512: f4754114f5fdc3c2f099c815de4b25881324d7a2ef5f18655ee2e29932376729ac3ad2bc8c96e86a800544c56b055a7fc1a9931a7523398cef7a84d5cdfbcf12
+Description: FFmpeg library with functions for simplifying programming - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library is a utility library to aid portable multimedia programming.
+ It contains safe portable string functions, random number generators, data
+ structures, additional mathematics functions, cryptography and multimedia
+ related functionality (like enumerations for pixel and sample formats).
+ It is not a library for code needed by both libavcodec and libavformat.
+ The goal for this library is to be modular, small, efficient and useful.
+ .
+ This package contains the runtime files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libavutil59
+Priority: optional
+Section: libs
 Installed-Size: 930
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: arm64
@@ -1007,6 +1531,36 @@ Multi-Arch: same
 Package: libpostproc-dev
 Priority: optional
 Section: libdevel
+Installed-Size: 123
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavutil-dev (= 7:7.1.6-0+deb13u1+handtop1), libpostproc58 (= 7:7.1.6-0+deb13u1+handtop1)
+Filename: pool/main/f/ffmpeg/libpostproc-dev_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 93824
+MD5sum: c8d8673ced59c2678b71725e638d10d3
+SHA1: 2a197ca85d0131bb139e061b552f8bd7688280fc
+SHA256: 696ee56b2d95967bd06897531dda779d285ff036c1ea2a941779e02ebcb5c4e6
+SHA512: 9f3a9d3ff6b74b86447579925987dc75ef3108b9e21ebc06d0063ca6069628355fea5a559af8973819804ed3991e9a77ca43a2ce98c8c9dfcdec28b2caabdc7c
+Description: FFmpeg library for post processing - development files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides video post processing.
+ .
+ This package contains the development files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libpostproc-dev
+Priority: optional
+Section: libdevel
 Installed-Size: 97
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: arm64
@@ -1067,6 +1621,36 @@ Multi-Arch: same
 Package: libpostproc58
 Priority: optional
 Section: libs
+Installed-Size: 184
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavutil59 (>= 7:7.1.6), libc6 (>= 2.41)
+Filename: pool/main/f/ffmpeg/libpostproc58_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 113560
+MD5sum: 8cd13f3f8cb33a0fb9a389e786960d99
+SHA1: c884a8682d0126b81649c27751f6877e4f3a572c
+SHA256: a3c396c17431ecf43fae2e7fb1ac2d4cf476eba000f063039f96eb5a0b8716ae
+SHA512: 7c556ed6c0a7c96cb662a41f1f1e7ef9cb341d9f18a39b99d9943d6ef26742610742bb3847b87734fc97a4e0b67d8b3f083e52f38e9e2163048648af3b517488
+Description: FFmpeg library for post processing - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library provides video post processing.
+ .
+ This package contains the runtime files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libpostproc58
+Priority: optional
+Section: libs
 Installed-Size: 158
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: arm64
@@ -1120,6 +1704,53 @@ Description: FFmpeg library for post processing - runtime files
  This package contains the runtime files.
  .
  Handtop build: Debian's ffmpeg 7:7.1.5-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libswresample-dev
+Priority: optional
+Section: libdevel
+Installed-Size: 142
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavutil-dev (= 7:7.1.6-0+deb13u1+handtop1), libswresample5 (= 7:7.1.6-0+deb13u1+handtop1)
+Filename: pool/main/f/ffmpeg/libswresample-dev_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 99284
+MD5sum: 5dfeeca99b4f1373b4b3ad456ac38b55
+SHA1: aa931710e7783f6ee665929833414b7ec5ac635e
+SHA256: 2cd87b62479a2ad37de71b25b8d63c0a0ccdf469e6575fecf24a9bff94b7e2b3
+SHA512: b86fb00090f23ac6fd6c3c5e69dc6c4ef335423c02d85d0376ff3630715a35549f6489fbdbdf3d6680294c3788843d0d694b749fc2bbef90a60ed9287c27e98d
+Description: FFmpeg library for audio resampling, rematrixing etc. - development files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library performs highly optimized audio resampling, rematrixing
+ and sample format conversion operations.
+ Specifically, this library performs the following conversions:
+  * Resampling is the process of changing the audio rate, for example from a
+    high sample rate of 44100Hz to 8000Hz. Audio conversion from high to low
+    sample rate is a lossy process. Several resampling options and algorithms
+    are available.
+  * Rematrixing is the process of changing the channel layout, for example from
+    stereo to mono. When the input channels cannot be mapped to the output
+    streams, the process is lossy, since it involves different gain factors
+    and mixing. Various other audio conversions (e.g. stretching and padding)
+    are enabled through dedicated options.
+  * Format conversion is the process of converting the type of samples, for
+    example from 16-bit signed samples to unsigned 8-bit or float samples.
+    It also handles packing conversion, when passing from packed layout (all
+    samples belonging to distinct channels interleaved in the same buffer), to
+    planar layout (all samples belonging to the same channel stored in a
+    dedicated buffer or "plane").
+ .
+ This package contains the development files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
  hardware decoders for Allwinner's video engine (Cedrus).
 Homepage: https://ffmpeg.org/
 Multi-Arch: same
@@ -1221,6 +1852,53 @@ Multi-Arch: same
 Package: libswresample5
 Priority: optional
 Section: libs
+Installed-Size: 248
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavutil59 (>= 7:7.1.6), libc6 (>= 2.41)
+Filename: pool/main/f/ffmpeg/libswresample5_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 126004
+MD5sum: 0887a44e95226a8ee5e3b78b550bd79c
+SHA1: c44c7b7b9535999971d7946349de3fc4e4600a77
+SHA256: 8a973f17bd48263a7edb69084c42ac3fb0c43f07e4823b522dca66f2e65bd862
+SHA512: 55c17ef6efe3e9ca381440b3f69d2513922ec6691f37752155efea523e984b9d0800b1725d13103231757eadbe6f9ee1782e616e77bf955b4c3ebd83b1b1d4e1
+Description: FFmpeg library for audio resampling, rematrixing etc. - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library performs highly optimized audio resampling, rematrixing
+ and sample format conversion operations.
+ Specifically, this library performs the following conversions:
+  * Resampling is the process of changing the audio rate, for example from a
+    high sample rate of 44100Hz to 8000Hz. Audio conversion from high to low
+    sample rate is a lossy process. Several resampling options and algorithms
+    are available.
+  * Rematrixing is the process of changing the channel layout, for example from
+    stereo to mono. When the input channels cannot be mapped to the output
+    streams, the process is lossy, since it involves different gain factors
+    and mixing. Various other audio conversions (e.g. stretching and padding)
+    are enabled through dedicated options.
+  * Format conversion is the process of converting the type of samples, for
+    example from 16-bit signed samples to unsigned 8-bit or float samples.
+    It also handles packing conversion, when passing from packed layout (all
+    samples belonging to distinct channels interleaved in the same buffer), to
+    planar layout (all samples belonging to the same channel stored in a
+    dedicated buffer or "plane").
+ .
+ This package contains the runtime files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libswresample5
+Priority: optional
+Section: libs
 Installed-Size: 222
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: arm64
@@ -1315,6 +1993,47 @@ Multi-Arch: same
 Package: libswscale-dev
 Priority: optional
 Section: libdevel
+Installed-Size: 137
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavutil-dev (= 7:7.1.6-0+deb13u1+handtop1), libswscale8 (= 7:7.1.6-0+deb13u1+handtop1)
+Filename: pool/main/f/ffmpeg/libswscale-dev_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 97732
+MD5sum: ffa74544710f70099459f3ee95629dbb
+SHA1: 3f8993070cbe6b4f7d1e8b13b9fc0b8b466b9355
+SHA256: bf0848be980c110071a7444948c8003f22281b80eaaec2978c1084c8d8b2de05
+SHA512: b3d38f6d215f24d1c317f23ca431174e6a1115c4185fdf6953fc3db51892cda2ecdf44db8afefaeb5eb9623c12bc8f68fe2b6f507ed49655fcced2fb4d0762a9
+Description: FFmpeg library for image scaling and various conversions - development files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library performs highly optimized image scaling and colorspace and pixel
+ format conversion operations.
+ Specifically, this library performs the following conversions:
+  * Rescaling is the process of changing the video size. Several rescaling
+    options and algorithms are available. This is usually a lossy process.
+  * Pixel format conversion is the process of converting the image format and
+    colorspace of the image, for example from planar YUV420P to RGB24 packed.
+    It also handles packing conversion, that is converts from packed layout
+    (all pixels belonging to distinct planes interleaved in the same buffer),
+    to planar layout (all samples belonging to the same plane stored in a
+    dedicated buffer or "plane"). This is usually a lossy process in case the
+    source and destination colorspaces differ.
+ .
+ This package contains the development files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libswscale-dev
+Priority: optional
+Section: libdevel
 Installed-Size: 111
 Maintainer: Handtop <https://github.com/junsulee119/handtop>
 Architecture: arm64
@@ -1390,6 +2109,47 @@ Description: FFmpeg library for image scaling and various conversions - developm
  This package contains the development files.
  .
  Handtop build: Debian's ffmpeg 7:7.1.5-0+deb13u1 plus the V4L2 request API
+ hardware decoders for Allwinner's video engine (Cedrus).
+Homepage: https://ffmpeg.org/
+Multi-Arch: same
+
+Package: libswscale8
+Priority: optional
+Section: libs
+Installed-Size: 568
+Maintainer: Handtop <https://github.com/junsulee119/handtop>
+Architecture: arm64
+Source: ffmpeg (7:7.1.6-0+deb13u1+handtop1)
+Version: 7:7.1.6-0+deb13u1+handtop1
+Depends: libavutil59 (= 7:7.1.6-0+deb13u1+handtop1), libc6 (>= 2.41)
+Filename: pool/main/f/ffmpeg/libswscale8_7.1.6-0+deb13u1+handtop1_arm64.deb
+Size: 231832
+MD5sum: 35f8f69beb871b46b381d69f6aa1d09b
+SHA1: 3e45493203055c16a87842b013bd00434ed19340
+SHA256: 505980412d6572dfa8d31cc0d6196be4a94e3b1d8980735c3d47e0522804a8bb
+SHA512: cb6cc4ff01c8fa72e015bbfaa01f71f10f11341f3327eb9e2a5c189a4635e63b143ad561d8197201037897c29c4ad4d5d1f2b6fd2d1991d467f9fc969095b821
+Description: FFmpeg library for image scaling and various conversions - runtime files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.
+ .
+ This library performs highly optimized image scaling and colorspace and pixel
+ format conversion operations.
+ Specifically, this library performs the following conversions:
+  * Rescaling is the process of changing the video size. Several rescaling
+    options and algorithms are available. This is usually a lossy process.
+  * Pixel format conversion is the process of converting the image format and
+    colorspace of the image, for example from planar YUV420P to RGB24 packed.
+    It also handles packing conversion, that is converts from packed layout
+    (all pixels belonging to distinct planes interleaved in the same buffer),
+    to planar layout (all samples belonging to the same plane stored in a
+    dedicated buffer or "plane"). This is usually a lossy process in case the
+    source and destination colorspaces differ.
+ .
+ This package contains the runtime files.
+ .
+ Handtop build: Debian's ffmpeg 7:7.1.6-0+deb13u1 plus the V4L2 request API
  hardware decoders for Allwinner's video engine (Cedrus).
 Homepage: https://ffmpeg.org/
 Multi-Arch: same
